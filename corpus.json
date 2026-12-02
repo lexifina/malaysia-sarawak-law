@@ -1,0 +1,21 @@
+{
+ "corpus": "my/sarawak/acts",
+ "path": "malaysia/sarawak/acts",
+ "acts": 73,
+ "future_branch": "future",
+ "publisher": "State Attorney-General's Chambers, Sarawak (Sarawak LawNet)",
+ "name": "Sarawak",
+ "code": "MY-13",
+ "language": "en",
+ "coverage": "73 acts, 73 dated versions from 2004-01-01 to 2026-06-30; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2004-01-01",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: State Attorney-General's Chambers, Sarawak (Sarawak LawNet).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
