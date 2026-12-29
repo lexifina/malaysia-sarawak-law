@@ -1,7 +1,7 @@
 {
 "layout": "<kind>/<year>/<number>",
 "since": "2026-11-10",
-"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder.",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
 "paths": {
 "administration-of-estates-ordinance-1933": "ordinance/1933/administration-of-estates",
 "administrative-areas-ordinance-2000": "ordinance/2000/administrative-areas",
@@ -9,7 +9,7 @@
 "advocates-ordinance-1953": "ordinance/1953/advocates",
 "application-of-laws-ordinance-1958": "ordinance/1958/application-of-laws",
 "bintulu-development-authority-ordinance-1978": "ordinance/1978/bintulu-development-authority",
-"brooke-dockyard-and-engineering-works-corporation-repeal-and-successor-company-o": "brooke-dockyard-and-engineering-works-corporation-repeal-and-successor-company-o",
+"brooke-dockyard-and-engineering-works-corporation-repeal-and-successor-company-o": "ordinance/1994/brooke-dockyard-and-engineering-works-corporation-repeal-and-successor-company",
 "charitable-trusts-ordinance-1994": "ordinance/1994/charitable-trusts",
 "city-of-kuching-north-ordinance-1988": "ordinance/1988/city-of-kuching-north",
 "city-of-kuching-ordinance-1988": "ordinance/1988/city-of-kuching",
@@ -76,5 +76,45 @@
 "water-ordinance-1994": "ordinance/1994/water",
 "wild-life-protection-ordinance-1998": "ordinance/1998/wild-life-protection",
 "written-law-simplified-publication-ordinance-2000": "ordinance/2000/written-law-simplified-publication"
-}
+},
+"place": [
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-(\\d\\d)-(\\d\\d)-([0-9a-z-]+)",
+"\\1/\\2/\\3-\\4-\\5"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([0-9][0-9a-z-]*)",
+"\\1/\\2/\\3"
+],
+[
+"([a-z][a-z-]*?)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\3/\\2"
+],
+[
+"([a-z0-9-]+)-regulations?-(1[6-9]\\d\\d|20[0-2]\\d)",
+"regulation/\\2/\\1"
+],
+[
+"([a-z0-9-]+)-(act|law|code|ordinance|rules|statute|decree|order)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\2/\\3/\\1"
+],
+[
+"([a-z][a-z0-9-]+)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"act/\\2/\\1"
+],
+[
+"(constitu\\w*|konstitu\\w*|verfassung|grundgesetz|lei-organica|ustava|ustav)(-.*)?",
+"constitution/\\g<0>"
+],
+[
+"(cod|kodeks|kodeksi|kodik|kod|codice|code|kodex)[a-z]*-.+",
+"code/\\g<0>"
+],
+[
+"([a-z][a-z-]*?)-(1[6-9]\\d\\d|20[0-2]\\d)-([a-z][0-9a-z-]*)",
+"\\1/\\2/\\3"
+]
+],
+"unplaced": "hold",
+"extended": "2026-12-29"
 }
