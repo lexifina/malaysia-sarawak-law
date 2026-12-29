@@ -12,7 +12,7 @@ It follows the shared design of [lexifina/global-law](https://github.com/lexifin
 
 | Folder | What |
 | --- | --- |
-| one folder per Ordinance (by its short title, e.g. `advocates-ordinance-1953/`) | the Ordinance as reprinted: `000-title.md`, one file per section, one per Schedule |
+| one folder per Ordinance (by its short title, e.g. `ordinance/1953/advocates/`) | the Ordinance as reprinted: `000-title.md`, one file per section, one per Schedule |
 
 The Ordinances are added in parts in the order of LawNet's full listing. Subsidiary legislation is not included. An Ordinance is left out until its text can be read reliably and its current version can be dated from the source. This includes reprints whose Schedules hold tables or forms the independent check below does not find in the same order, and reprints with neither a cover amendment date nor a dated final List of Amendments entry.
 
